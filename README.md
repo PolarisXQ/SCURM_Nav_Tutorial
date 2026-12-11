@@ -1,6 +1,6 @@
-# SCURM火锅战队 24赛季哨兵导航
+# SCURM Hotpot Team Sentry Navigation (2024 Season)
 
-## 包说明
+## Packages
 
 | Package Name | Description |
 |--------------|-------------|
@@ -107,3 +107,9 @@ ros2 launch rm_decision_cpp run.launch.py
 ## Acknowledgment
 
 rm_simulation packages is from [pb_rm_simulation](https://github.com/LihanChen2004/pb_rm_simulation), big thanks to [LihanChen2004](https://github.com/LihanChen2004)
+
+## License
+
+Original code that PolarisXQ has the right to license is available under the [Apache License 2.0](LICENSE). Third-party code and assets are subject to their respective licenses. When redistributing modified Apache-2.0 files, mark the changes and retain the applicable copyright, license, and attribution notices.
+
+The `rm_simulation/pb_rm_simulation` package is based on [LihanChen2004/pb_rm_simulation](https://github.com/LihanChen2004/pb_rm_simulation). The [upstream MIT license](rm_simulation/pb_rm_simulation/LICENSE) applies to materials released under that license by upstream. Before redistributing robot models or other assets, check each file's provenance, modifications, and applicable license.
